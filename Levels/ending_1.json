@@ -1,7 +1,7 @@
 [
 	{
 		"id": 0,
-		"text": "You wake up in a small tenement that was for sale in TUrnip Hill. Your boss is calling you.",
+		"text": "You wake up in a small tenement that was for sale in Turnip Hill. Your boss is calling you.",
 		"commands": {
 			"phone": 1
 		}
